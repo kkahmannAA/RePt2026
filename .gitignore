@@ -1,0 +1,11 @@
+# Local runtime, credentials and generated inventory data
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+email.dat
+email_settings.json
+*.xls*
+*.log*
+*.zip
+*.csv
